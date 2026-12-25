@@ -2,7 +2,7 @@
 
 ### Building a Database from Scratch Using Python
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
+![Python](https://img.shields.io/badge/Python-3.14.6-blue?logo=python)
 ![Project](https://img.shields.io/badge/Project-Hedis-blue)
 ![Development](https://img.shields.io/badge/Development-Version%20by%20Version-success)
 ![Category](https://img.shields.io/badge/Category-Database%20Engineering-orange)
