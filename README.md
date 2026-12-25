@@ -3,8 +3,8 @@
 ### Building a Database from Scratch Using Python
 
 ![Python](https://img.shields.io/badge/Python-3.14.6-blue?logo=python)
+![Version](https://img.shields.io/badge/Versions-v1.0--v4.0-red)
 ![Project](https://img.shields.io/badge/Project-Hedis-blue)
-![Development](https://img.shields.io/badge/Development-Version%20by%20Version-success)
 ![Category](https://img.shields.io/badge/Category-Database%20Engineering-orange)
 
 ---
@@ -13,7 +13,7 @@
 
 **Hedis** is a Mini Redis-Inspired Database developed using Python as a personal learning and software development project.
 
-The project explores how a database application works internally by building one step by step, starting from a simple Python dictionary and gradually introducing database operations, persistent storage, modular architecture, error handling and advanced functionality.
+The project explores how a database application works internally by building one step by step, starting from a simple Python dictionary and gradually introducing database operations, persistent storage, modular architecture, error handling and backup mechanisms.
 
 Hedis is developed version by version, with every release introducing improvements in functionality, code organisation and database architecture.
 
@@ -21,10 +21,9 @@ The main objective is to understand database fundamentals through practical impl
 
 ## Project Evolution
 
-Hedis has evolved through multiple development stages.
+Hedis has evolved through four major development stages.
 
-<details>
-<summary><b>Hedis v1.0 – Basic Database Foundation</b></summary>
+### Hedis v1.0 – Basic Database Foundation
 
 The first version established the foundation of the Hedis database.
 
@@ -40,10 +39,7 @@ The first version established the foundation of the Hedis database.
 
 **Key Learning:** Python dictionaries, variables, conditions, loops and user input.
 
-</details>
-
-<details>
-<summary><b>Hedis v2.0 – Improved Database Operations</b></summary>
+### Hedis v2.0 – Improved Database Operations
 
 The second version improved the command system and introduced additional database functionality.
 
@@ -57,10 +53,7 @@ The second version improved the command system and introduced additional databas
 
 **Key Learning:** Functions, validation, string manipulation and error handling.
 
-</details>
-
-<details>
-<summary><b>Hedis v3.0 – Persistent Database Storage</b></summary>
+### Hedis v3.0 – Persistent Database Storage
 
 The third version introduced persistent storage, allowing database information to survive program restarts.
 
@@ -79,10 +72,7 @@ The third version introduced persistent storage, allowing database information t
 
 **Key Learning:** JSON serialization, file handling, Python functions and exception handling.
 
-</details>
-
-<details>
-<summary><b>Hedis v4.0 – Modular Database Architecture</b></summary>
+### Hedis v4.0 – Modular Database Architecture
 
 The fourth version introduced a modular architecture by separating the application into multiple Python files.
 
@@ -99,48 +89,23 @@ The fourth version introduced a modular architecture by separating the applicati
 
 **Key Learning:** Modular programming, imports, custom exceptions, software architecture and maintainability.
 
-</details>
-
-<details>
-<summary><b>Hedis v5.0 – Advanced Database Development</b></summary>
-
-The fifth version focuses on extending the database engine and improving its internal functionality.
-
-**Development highlights:**
-- Improved database engine.
-- Persistent JSON storage.
-- Backup and restore mechanism.
-- SET, GET, UPDATE and DELETE operations.
-- EXISTS functionality.
-- SEARCH functionality.
-- STATS functionality.
-- Improved storage management.
-- More organised database operations.
-
-**Key Learning:** Database engine design, storage management, searching, statistics and software development practices.
-
-</details>
-
 ---
 
 ## Version Comparison
 
-| Feature | v1.0 | v2.0 | v3.0 | v4.0 | v5.0 |
-|---|:---:|:---:|:---:|:---:|:---:|
-| SET / GET | ✓ | ✓ | ✓ | ✓ | ✓ |
-| DELETE | ✓ | ✓ | ✓ | ✓ | ✓ |
-| EXISTS | ✓ | ✓ | ✓ | ✓ | ✓ |
-| SHOW | ✓ | ✓ | ✓ | ✓ | — |
-| UPDATE | — | ✓ | ✓ | ✓ | ✓ |
-| JSON Persistence | — | — | ✓ | ✓ | ✓ |
-| RENAME | — | — | ✓ | ✓ | — |
-| KEYS / COUNT | — | — | ✓ | ✓ | — |
-| Modular Architecture | — | — | — | ✓ | ✓ |
-| Custom Exceptions | — | — | — | ✓ | — |
-| Backup / Restore | — | — | — | ✓ | ✓ |
-| SEARCH / STATS | — | — | — | — | ✓ |
-
-*The table describes the documented version progression. Confirm individual command availability against each release's source code before treating this as a complete compatibility matrix.*
+| Feature | v1.0 | v2.0 | v3.0 | v4.0 |
+|---|:---:|:---:|:---:|:---:|
+| SET / GET | ✓ | ✓ | ✓ | ✓ |
+| DELETE | ✓ | ✓ | ✓ | ✓ |
+| EXISTS | ✓ | ✓ | ✓ | ✓ |
+| SHOW | ✓ | ✓ | ✓ | ✓ |
+| UPDATE | — | ✓ | ✓ | ✓ |
+| JSON Persistence | — | — | ✓ | ✓ |
+| RENAME | — | — | ✓ | ✓ |
+| KEYS / COUNT | — | — | ✓ | ✓ |
+| Modular Architecture | — | — | — | ✓ |
+| Custom Exceptions | — | — | — | ✓ |
+| Backup / Restore | — | — | — | ✓ |
 
 ## Technologies Used
 
@@ -155,16 +120,17 @@ The fifth version focuses on extending the database engine and improving its int
 
 Hedis has evolved from a single-file application into a modular database project.
 
-**Earlier versions:**
+**Earlier versions (v1.0–v2.0):**
 - Single Python program.
 - Dictionary-based storage.
 - Command-line interaction.
+- Basic database operations.
 
-**Later versions:**
+**Later versions (v3.0–v4.0):**
+- Persistent JSON storage.
 - Separate application modules.
 - Dedicated database operations.
-- Storage management.
-- Error handling.
+- Custom error handling.
 - Backup and restore mechanisms.
 
 ## Installation and Execution
@@ -175,23 +141,23 @@ Clone the repository:
 git clone YOUR_REPOSITORY_URL
 ```
 
-Navigate to the required version folder:
+Navigate to the project directory:
 
 ```bash
 cd Hedis
 ```
 
-Run the version you want to explore:
+Navigate to the version you want to explore and run its main Python file.
+
+For example:
 
 ```bash
 python hedis.py
 ```
 
-For versions with different project structures, follow the instructions in their respective directories.
+Follow the instructions in the respective version directory.
 
 ## Project Structure
-
-The repository can be organised as follows:
 
 ```text
 Hedis/
@@ -203,8 +169,10 @@ Hedis/
 ├── v3.0/
 │
 ├── v4.0/
-│
-├── v5.0/
+│   ├── hedis.py
+│   ├── commands.py
+│   ├── storage.py
+│   └── errors.py
 │
 └── README.md
 ```
@@ -221,22 +189,20 @@ Through Hedis, the project explores:
 - How persistent storage works.
 - How JSON interacts with Python.
 - How modular software architecture is designed.
-- How exceptions are handled.
-- How backup and restore mechanisms work.
-- How a software project evolves through version control.
+- How custom exceptions work.
+- How backup and restore mechanisms operate.
+- How software projects evolve through version-by-version development.
 
 ## Future Development
 
-Hedis is an evolving project. Potential future improvements include:
+Potential improvements for future versions include:
 
 - Graphical user interface.
 - Advanced search operations.
 - Improved database performance.
 - Better storage architecture.
 - Additional database commands.
-- More advanced database management features.
-
-These are development possibilities, not existing feature claims.
+- Advanced database management features.
 
 ## Project Information
 
@@ -244,10 +210,10 @@ These are development possibilities, not existing feature claims.
 |---|---|
 | Project Name | Hedis |
 | Project Type | Mini Redis-Inspired Database |
+| Current Documented Versions | v1.0 – v4.0 |
 | Language | Python |
 | Developer | Harshvardhan Uday Gaikwad |
-| Education | B.Tech Computer Science, Second Year |
-| Development | Version-by-version |
+| Education | B.Tech Computer Science |
 | Category | Database Engineering / Software Development |
 
 ## Disclaimer
@@ -268,5 +234,4 @@ GitHub: [@harshvardhan9596](https://github.com/harshvardhan9596)
 
 ### Building Hedis, One Version at a Time.
 
-*From a simple Python dictionary to a modular database engine.*
-
+*From a simple Python dictionary to a modular database architecture.*
