@@ -2,9 +2,9 @@
 ### A Mini Redis-Inspired Database
 
 ![Python](https://img.shields.io/badge/Python-3.14.6-blue?logo=python)
-![Version](https://img.shields.io/badge/Version-4.0-red)
+![Version](https://img.shields.io/badge/Version-2.0-red)
 ![Project](https://img.shields.io/badge/Project-Educational%20Database-green)
-![Status](https://img.shields.io/badge/Status-Completed-success)
+![Status](https://img.shields.io/badge/Status-on-progress-success)
 
 ---
 
