@@ -138,7 +138,7 @@ Hedis has evolved from a single-file application into a modular database project
 Clone the repository:
 
 ```bash
-(https://github.com/harshvardhan9596/Hedis/tree/main)
+git clone (https://github.com/harshvardhan9596/Hedis)
 ```
 
 Navigate to the project directory:
