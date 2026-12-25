@@ -216,6 +216,8 @@ Potential improvements for future versions include:
 | Education | B.Tech Computer Science |
 | Category | Database Engineering / Software Development |
 
+[![Architecture diagram of harshvardhan9596/hedis](https://gitdiagram.com/harshvardhan9596/hedis/diagram.png)](https://gitdiagram.com/harshvardhan9596/hedis?utm_source=readme&utm_medium=picture)
+
 ## Disclaimer
 
 Hedis is an educational database development project created for learning and experimentation.
