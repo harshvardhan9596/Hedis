@@ -2,7 +2,7 @@
 
 **A modular Python-based key-value database with persistent storage, backup and restore functionality.**
 
-![Python](https://img.shields.io/badge/Python-3.14.7-blue?logo=python)
+![Python](https://img.shields.io/badge/Python-3.14.6-blue?logo=python)
 ![Version](https://img.shields.io/badge/Version-4.0-red)
 ![Project](https://img.shields.io/badge/Project-Educational%20Database-green)
 ![Status](https://img.shields.io/badge/Status-Completed-success)
