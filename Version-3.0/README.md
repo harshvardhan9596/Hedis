@@ -1,6 +1,13 @@
 # Hedis v3.0
 ### A Mini Redis-Inspired Database
 
+![Python](https://img.shields.io/badge/Python-3.14.6-blue?logo=python)
+![Version](https://img.shields.io/badge/Version-3.0-red)
+![Project](https://img.shields.io/badge/Project-Educational%20Database-green)
+![Status](https://img.shields.io/badge/Status-Completed-success)
+
+---
+
 **Author:** Harshvardhan Uday Gaikwad
 
 **Language:** Python
