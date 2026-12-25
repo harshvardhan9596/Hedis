@@ -2,6 +2,13 @@
 
 Hey! Welcome to Hedis.
 
+![Python](https://img.shields.io/badge/Python-3.14.6-blue?logo=python)
+![Version](https://img.shields.io/badge/Version-1.0-red)
+![Project](https://img.shields.io/badge/Project-Educational%20Database-green)
+![Status](https://img.shields.io/badge/Status-on-progress-success)
+
+---
+
 Hedis is my own mini database project, inspired by Redis and built using Python.
 I started building it because I wanted to understand how databases work behind the scenes instead of just learning the theory.
 This is the first version of Hedis. It is simple, but it helped me understand how to store, access and manage data using Python dictionaries.
