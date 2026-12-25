@@ -5,7 +5,7 @@ Hey! Welcome to Hedis.
 ![Python](https://img.shields.io/badge/Python-3.14.6-blue?logo=python)
 ![Version](https://img.shields.io/badge/Version-1.0-red)
 ![Project](https://img.shields.io/badge/Project-Educational%20Database-green)
-![Status](https://img.shields.io/badge/Status-on-progress-success)
+![Status](https://img.shields.io/badge/Status-on-progress)
 
 ---
 
